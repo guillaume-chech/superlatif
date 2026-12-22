@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Super la Tif</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Une coupe de cheveux aux enchères, au bénéfice du Bricole Social Club.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..500&family=EB+Garamond&family=Outfit:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="in"><h1>Super la Tif</h1></div></header>
+<main>
+<div class="bar"><div class="in cap"><span>Opération caritative au bénéfice du Bricole Social Club</span><span id="end" aria-live="polite"></span></div></div>
+<div class="in"><ul id="grid"></ul></div>
+</main>
+<p id="down" class="err" role="status" hidden></p>
+<section class="low"><div class="in">
+<div><h2>Comment ça marche</h2><ol><li>Signe avec ton nom. Il s'affiche sur les coupes que tu proposes et, si tu mises gros, parmi les plus généreux.</li><li>Vote en misant des euros, sur autant de coupes que tu veux. Tu peux changer ou retirer un vote jusqu'à la fin.</li><li>La coupe qui a la plus grosse cagnotte à la clôture gagne, sans veto. Seuls ceux qui ont voté pour elle paient.</li><li>Rien n'est débité ici. Guillaume récolte les mises après la clôture et reverse tout au Bricole Social Club.</li></ol></div>
+<div id="generous" hidden><h2>Les plus généreux</h2><ul id="top"></ul></div>
+</div></section>
+
+<dialog id="dName" aria-labelledby="tN"><form id="fName"><h2 id="tN">Signe l'album</h2><p>Ton nom s'affiche sur les coupes que tu proposes et, si tu mises gros, parmi les plus généreux.</p><label>Ton nom<input type="text" id="name" maxlength="24" required autocomplete="given-name"></label><p class="err" id="eName" role="alert"></p><div class="row"><button type="button" data-x>Annuler</button><button class="go">Signer</button></div></form></dialog>
+
+<dialog id="dBet" aria-labelledby="tB"><form id="fBet"><h2 id="tB"></h2><p>Tu votes en tant que <b id="as"></b>. <button type="button" id="who">Changer de nom</button></p><div class="chips" id="chips"></div><label>Ta mise en euros<input type="number" id="amount" min="1" max="500" step="1" required inputmode="numeric"></label><p id="effect" aria-live="polite"></p><p class="err" id="eBet" role="alert"></p><div class="row"><button type="button" data-x>Annuler</button><button type="button" id="drop">Retirer</button><button class="go">Voter</button></div></form></dialog>
+
+<dialog id="dAdd" aria-labelledby="tA"><form id="fAdd"><h2 id="tA">Propose une nouvelle coupe</h2><label>Nom de la coupe<input type="text" id="cut" maxlength="32" required></label><label>Image<input type="file" id="file" accept="image/*"><span class="pick cap">Choisir une image</span></label><img id="prev" alt="Aperçu de ta vignette" hidden><p class="err" id="eAdd" role="alert"></p><div class="row"><button type="button" data-x>Annuler</button><button class="go">Coller</button></div></form></dialog>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
