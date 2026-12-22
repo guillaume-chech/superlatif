@@ -79,7 +79,7 @@ function render() {
 <div class="pic"><img data-cut="${c.id}" alt="${esc(c.name)}"${images.get(c.id) ? ` src="${esc(images.get(c.id))}"` : ''}></div><h3>${esc(c.name)}</h3><p class="cap by">Par ${esc(c.by)}</p></div>
 <div class="row"><div class="pot">${euros(c.total)}</div>${state.closed ? '' :
     `<button class="go" data-bet="${c.id}" aria-label="${c.mine ? 'Changer ton vote pour' : 'Voter pour'} ${esc(c.name)}">${c.mine ? 'Changer' : 'Voter'}</button>`}</div></li>`).join('')
-    + (state.closed ? '' : `<li class="slot empty"><button id="add"><b>${state.next_id}</b>Propose une nouvelle coupe</button></li>`);
+    + (state.closed ? '' : `<li class="slot empty"><button id="add"><b>${state.next_id}</b>Proposer une nouvelle coupe</button></li>`);
   $('generous').hidden = !state.top.length;
   $('top').innerHTML = state.top.map(p => `<li>${esc(p.name)}<span>${euros(p.total)}</span></li>`).join('');
   state.cuts.forEach(c => loadImage(c.id));

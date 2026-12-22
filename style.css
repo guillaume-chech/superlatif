@@ -34,11 +34,9 @@ h1{font-size:clamp(34px,5.4vw,60px);font-weight:500;text-transform:uppercase;let
 .empty button:hover{background:#000}.empty b{font:400 60px/1 var(--didot);letter-spacing:0}
 
 .low{background:#000;color:#fff}
-.low .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(32px,7vw,96px);padding-block:clamp(48px,6vw,80px)}
+.low .in{padding-block:clamp(48px,6vw,80px)}
 .low h2{font-size:clamp(32px,4vw,44px);margin-bottom:24px}
-.low ol,.low ul{margin:0;padding:0;list-style-position:outside}
-.low ol{padding-left:1.1em;display:grid;gap:12px;font:400 19px/1.4 var(--text)}
-.low ul{list-style:none}
+.low ul{margin:0;padding:0;list-style:none}
 .low ul li{padding:12px 0;border-bottom:1px solid #4a4a4a;font-size:17px}
 .low li span{float:right}
 footer{background:#000;color:#cbcbcb;font-size:14px}footer .in>p{border-top:1px solid #4a4a4a;padding-block:22px}
@@ -62,4 +60,4 @@ button:disabled{opacity:.45;cursor:default}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:no-preference){.new .stk{animation:stick .4s ease-out}@keyframes stick{from{transform:translateY(-16px) scale(1.05);opacity:.4}}}
 @media(max-width:900px){#grid{gap:40px 22px}}
-@media(max-width:600px){.low .in{grid-template-columns:minmax(0,1fr)}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 14px}.slot .row button{width:100%}.slot h3{font-size:18px}.slot .by,.num{letter-spacing:.05em}}
+@media(max-width:600px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 14px}.slot .row button{width:100%}.slot h3{font-size:18px}.slot .by,.num{letter-spacing:.05em}}
