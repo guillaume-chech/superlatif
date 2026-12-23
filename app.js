@@ -75,11 +75,11 @@ function render() {
   const [first] = state.cuts;
   $('end').textContent = !state.closed ? `Fin des enchères le ${deadline()}`
     : first?.total ? `Enchères terminées, coupe gagnante : ${first.name}` : 'Enchères terminées';
-  $('grid').innerHTML = state.cuts.map(c => `<li class="slot${c.id === fresh ? ' new' : ''}"><div class="stk"><div class="num cap">N° ${c.id}</div>
+  $('grid').innerHTML = state.cuts.map(c => `<li class="slot${c.id === fresh ? ' new' : ''}"><div class="stk">
 <div class="pic"><img data-cut="${c.id}" alt="${esc(c.name)}"${images.get(c.id) ? ` src="${esc(images.get(c.id))}"` : ''}></div><h3>${esc(c.name)}</h3><p class="cap by">Par ${esc(c.by)}</p></div>
 <div class="row"><div class="pot">${euros(c.total)}</div>${state.closed ? '' :
     `<button class="go" data-bet="${c.id}" aria-label="${c.mine ? 'Changer ton vote pour' : 'Voter pour'} ${esc(c.name)}">${c.mine ? 'Changer' : 'Voter'}</button>`}</div></li>`).join('')
-    + (state.closed ? '' : `<li class="slot empty"><button id="add"><b>${state.next_id}</b>Proposer une nouvelle coupe</button></li>`);
+    + (state.closed ? '' : `<li class="slot empty"><button id="add">Proposer une nouvelle coupe</button></li>`);
   state.cuts.forEach(c => loadImage(c.id));
   if (focused) document.querySelector(`[data-bet="${focused}"]`)?.focus();
   fresh = 0;
