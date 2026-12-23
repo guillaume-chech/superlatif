@@ -33,12 +33,6 @@ h1{font-size:clamp(34px,5.4vw,60px);font-weight:500;text-transform:uppercase;let
 .empty button{flex:1;min-height:260px;border-color:#bdbdbd;background:#f5f5f5;display:grid;place-content:center;justify-items:center;gap:12px}
 .empty button:hover{background:#000}.empty b{font:400 60px/1 var(--didot);letter-spacing:0}
 
-.low{background:#000;color:#fff}
-.low .in{padding-block:clamp(48px,6vw,80px)}
-.low h2{font-size:clamp(32px,4vw,44px);margin-bottom:24px}
-.low ul{margin:0;padding:0;list-style:none}
-.low ul li{padding:12px 0;border-bottom:1px solid #4a4a4a;font-size:17px}
-.low li span{float:right}
 footer{background:#000;color:#cbcbcb;font-size:14px}footer .in>p{border-top:1px solid #4a4a4a;padding-block:22px}
 
 h2,.empty b{font-variation-settings:'opsz' 30}.slot .pot{font-variation-settings:'opsz' 14}

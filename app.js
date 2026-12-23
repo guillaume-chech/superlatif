@@ -80,8 +80,6 @@ function render() {
 <div class="row"><div class="pot">${euros(c.total)}</div>${state.closed ? '' :
     `<button class="go" data-bet="${c.id}" aria-label="${c.mine ? 'Changer ton vote pour' : 'Voter pour'} ${esc(c.name)}">${c.mine ? 'Changer' : 'Voter'}</button>`}</div></li>`).join('')
     + (state.closed ? '' : `<li class="slot empty"><button id="add"><b>${state.next_id}</b>Proposer une nouvelle coupe</button></li>`);
-  $('generous').hidden = !state.top.length;
-  $('top').innerHTML = state.top.map(p => `<li>${esc(p.name)}<span>${euros(p.total)}</span></li>`).join('');
   state.cuts.forEach(c => loadImage(c.id));
   if (focused) document.querySelector(`[data-bet="${focused}"]`)?.focus();
   fresh = 0;
