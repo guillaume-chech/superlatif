@@ -64,7 +64,7 @@ function deadline() {
     timeZone: 'Europe/Paris', day: 'numeric', month: 'long', year: 'numeric', hour: 'numeric', minute: '2-digit', hourCycle: 'h23'
   }).formatToParts(new Date(state.closes_at)).map(p => [p.type, p.value]));
   const day = parts.day === '1' ? '1er' : parts.day, minutes = parts.minute === '00' ? '' : ` ${parts.minute}`;
-  return `${day} ${parts.month} ${parts.year} à ${+parts.hour} h${minutes}`;
+  return `${day} ${parts.month} ${parts.year} à\u00a0${+parts.hour}\u00a0h${minutes}`;
 }
 
 function render() {
